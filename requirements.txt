@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+fastapi
+uvicorn
+joblib
+requests
+openpyxl
+mysql-connector-python
+python-dotenv

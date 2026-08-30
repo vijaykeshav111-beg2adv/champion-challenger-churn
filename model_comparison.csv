@@ -1,0 +1,3 @@
+model,model_name,requests,correct,incorrect,accuracy,precision,recall,f1
+Champion,Logistic Regression,907,824,83,0.9084895259095921,0.9458917835671342,0.8939393939393939,0.9191820837390458
+Challenger,Random Forest,93,93,0,1.0,1.0,1.0,1.0
